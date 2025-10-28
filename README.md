@@ -2,7 +2,7 @@
 
 This is a project I made when I was still horrible at coding (1 file with 700 lines ^^)
 
-It was used to create the [compilations for BOTW Shrine Tasks]()
+It was used to create the [compilations for BOTW Shrine Tasks](https://www.youtube.com/watch?v=2kKVeSPjjLc&list=PLrVd1uuUdDL5845_f72bdIbqNkOd1rdZr&index=38)
 
 This program:
 
